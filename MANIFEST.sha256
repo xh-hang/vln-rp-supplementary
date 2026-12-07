@@ -1,7 +1,7 @@
 9bb8a625fa3eab93213d0d4dfc5f18e3c4e46a431019f207048d4dc953f0f8e4  ./.gitignore
 bedc937d0c1e908f011168e3ecb71e8e344521f5f11806e79dfc6f9516272aa7  ./mp3d2gazebo/docs/design-2026-12-02.md
 bc58cbbe37f21695ceeca8b34b545f56f9222507a4512085962c08bb58b54a43  ./mp3d2gazebo/docs/parity-diagnosis-2026-12-04.md
-926b32908d57155af1d95636dfc40ed537c6b582d2c9c8970a941e5f9b828c6a  ./mp3d2gazebo/docs/pilot-report-2026-12-04.md
+b9565ab8a8da4ca10637bbe215562246342892d042777d40ccfac40b2d1b5f6e  ./mp3d2gazebo/docs/pilot-report-2026-12-04.md
 0fde2e600b9ea02ab0796a1b2618df5a9058854c9f97874ede9b1a373f42f1b0  ./mp3d2gazebo/out/config.yaml
 9529a0810c052a25696ef086e7d11bb8cb2347d47d13b7f427713547986f779c  ./mp3d2gazebo/out/episodes/8194nk5LbLH.jsonl
 dc8d94304a2c8091d1ecc8d4a497d58430327a8c8cbd3dbf35a63d381d225f9b  ./mp3d2gazebo/out/models/mp3d_8194nk5LbLH/meshes/basis_manifest.json
@@ -64,9 +64,10 @@ e0a5a9c3d9d59cfcfebaa0fffe65d4c6e10b711c87fda83e5051ac9729c96003  ./mp3d2gazebo/
 e1707c0b479c7f5d43c82a6366742bea9c310e4b23c7523c659232a849b7bb42  ./mp3d2gazebo/out/screenshots/pose2_sidebyside.png
 8e828b0b9cf3900f4b9610d877331c92b37a2223105cb44e4a56ac6fff5c7aa0  ./mp3d2gazebo/out/screenshots/pose3_sidebyside.png
 944575c0619df5f7409ad9c949506ed2ba3a3c040f87d134ffdf9e683b75bb48  ./mp3d2gazebo/out/screenshots/pose4_sidebyside.png
+2ae1ad3f39d3faa3b30cfea80a82cc8e1539f01debfd8867380f3bfb0c3fb815  ./mp3d2gazebo/out/screenshots/three-pose-parity.png
 02a52c1b9f5689af2aabf35a0257afd6140d9ad5c62810285f8e9e41e3248df8  ./mp3d2gazebo/out/summary.csv
 82ef31f75f8721a218479f714fe96934f0df895d5107836c729b5a983813c441  ./mp3d2gazebo/out/worlds/mp3d_8194nk5LbLH.world
-b0eddaeba0e47477bd8eb99a97b53ef9d60f9f8cd2ce037358f271f20a288437  ./mp3d2gazebo/README.md
+3fe0a9d8da76d970079875af53abfcd3abab89b9a895cdf489d0a219c777bac0  ./mp3d2gazebo/README.md
 f75da21b6354410d3a00c6388f34d7c744eb5fa307e4d95075419d33f16b57ab  ./mp3d2gazebo/tools/bake_atlas.py
 65eb74d91d8a367c4f089f8114150340628823538d8e39f474d6c6c70a12ed91  ./mp3d2gazebo/tools/build_atlas_model.py
 798e1d8a91273ab2e3af12068ad17f52af4b49bb3bb0d2dce375f10e07566c97  ./mp3d2gazebo/tools/convert_episodes.py

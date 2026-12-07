@@ -63,6 +63,8 @@ out/
 
 G7 位姿对比(Gazebo/Habitat 亮度均值):94/140、98/112、94/114、119/84、86/109。结构一致,色调与清晰度有差异,属渲染器差异;并排图供人工判断。
 
+代表性室内位姿的 Habitat / Gazebo / 逐像素差值三联图见 `../out/screenshots/three-pose-parity.png`（Pose 0 大厅、Pose 1 厨房、Pose 4 开放式厨房；右列为 |ΔRGB| turbo 色标、p99 归一化）。
+
 ---
 
 ## 3 关键核验结论(设计文档第 11 节)

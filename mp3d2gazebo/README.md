@@ -43,6 +43,12 @@ mp3d2gazebo/
 
 Key conventions: GLB is Z-up in metres, SDF pose rotation is 0; Habitat→mesh mapping is `(x_g, y_g, z_g) = (x_h, −z_h, y_h)`; `start_rotation` is xyzw with pure yaw; Basis textures are decoded to PNG and V-flipped.
 
+## Three-pose visual parity
+
+![Three-pose Habitat / Gazebo / absolute RGB difference](out/screenshots/three-pose-parity.png)
+
+Rows: Pose 0 (lobby), Pose 1 (kitchen), Pose 4 (open kitchen). Columns: Habitat, Gazebo, absolute RGB difference (turbo colormap, p99-normalized; MAE per row). Dark holes in the Gazebo column are missing scan geometry; the difference panel makes them visible rather than hiding them.
+
 ## Model contents
 
 The runtime model is about 122 MB: `model.config`, `model.sdf`, `meshes/visual.obj` (49 MB), `visual.mtl`, 34 `tex_*.png` textures, and `collision.stl` (5 MB). Intermediate `.basis` and `visual_singlesided.obj` are omitted. The input Habitat GLB is not included; conversion details are in `docs/design-2026-12-02.md`.
