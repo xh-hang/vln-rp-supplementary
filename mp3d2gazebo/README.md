@@ -47,7 +47,7 @@ Key conventions: GLB is Z-up in metres, SDF pose rotation is 0; Habitat→mesh m
 
 ![Three-pose Habitat / Gazebo / absolute RGB difference](out/screenshots/three-pose-parity.png)
 
-Rows: Pose 0 (lobby), Pose 1 (kitchen), Pose 4 (open kitchen). Columns: Habitat, Gazebo, absolute RGB difference (turbo colormap, p99-normalized; MAE per row). Dark holes in the Gazebo column are missing scan geometry; the difference panel makes them visible rather than hiding them.
+Rows: ep220 (lobby, MAE 4.4), ep289 (kitchen, 3.3), ep919 (open kitchen, 4.7). Columns: Habitat, Gazebo, absolute RGB difference (turbo colormap, p99-normalized). Dark holes in the Gazebo column are missing scan geometry; the difference panel makes them visible rather than hiding them.
 
 ## Model contents
 
