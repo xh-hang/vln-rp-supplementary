@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <model name="mp3d_8194nk5LbLH">
+    <static>true</static>
+    <link name="scene">
+      <!-- GLB/MP3D geometry is Z-up in metres: no rotation needed -->
+      <pose>0 0 0 0 0 0</pose>
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://mp3d_8194nk5LbLH/meshes/visual.obj</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+      </visual>
+      <collision name="collision">
+        <geometry>
+          <mesh>
+            <uri>model://mp3d_8194nk5LbLH/meshes/collision.stl</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>

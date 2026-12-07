@@ -1,0 +1,341 @@
+{
+  "scan": "8194nk5LbLH",
+  "G5": {
+    "load_seconds": 1.1,
+    "probe_topics_present": true,
+    "rtf_seconds": 30,
+    "rtf_samples": 149,
+    "rtf_mean": 0.9637583892617447,
+    "rtf_min": 0.96,
+    "threshold": 0.8,
+    "pass": true
+  },
+  "G6": {
+    "object": "box 0.2m, mu=1.0, drop 1.0m",
+    "n": 20,
+    "n_ok": 20,
+    "pass": true,
+    "results": [
+      {
+        "ball": "block_0",
+        "x": 8.629,
+        "y": -1.771,
+        "ground_z": 2.801,
+        "final_xyz": [
+          8.627,
+          -1.771,
+          2.901
+        ],
+        "z": 2.901,
+        "z2": 2.901,
+        "rest_on_floor": true,
+        "stationary": true,
+        "ok": true
+      },
+      {
+        "ball": "block_1",
+        "x": 7.053,
+        "y": -1.107,
+        "ground_z": 2.795,
+        "final_xyz": [
+          7.054,
+          -1.108,
+          2.894
+        ],
+        "z": 2.894,
+        "z2": 2.894,
+        "rest_on_floor": true,
+        "stationary": true,
+        "ok": true
+      },
+      {
+        "ball": "block_2",
+        "x": 3.069,
+        "y": -4.841,
+        "ground_z": 0.002,
+        "final_xyz": [
+          3.069,
+          -4.84,
+          0.101
+        ],
+        "z": 0.101,
+        "z2": 0.101,
+        "rest_on_floor": true,
+        "stationary": true,
+        "ok": true
+      },
+      {
+        "ball": "block_3",
+        "x": 0.871,
+        "y": -4.959,
+        "ground_z": -0.001,
+        "final_xyz": [
+          0.871,
+          -4.958,
+          0.098
+        ],
+        "z": 0.098,
+        "z2": 0.098,
+        "rest_on_floor": true,
+        "stationary": true,
+        "ok": true
+      },
+      {
+        "ball": "block_4",
+        "x": 8.676,
+        "y": -4.811,
+        "ground_z": 1.241,
+        "final_xyz": [
+          8.673,
+          -4.811,
+          1.341
+        ],
+        "z": 1.341,
+        "z2": 1.341,
+        "rest_on_floor": true,
+        "stationary": true,
+        "ok": true
+      },
+      {
+        "ball": "block_5",
+        "x": -0.214,
+        "y": 2.305,
+        "ground_z": -0.012,
+        "final_xyz": [
+          -0.215,
+          2.305,
+          0.087
+        ],
+        "z": 0.087,
+        "z2": 0.087,
+        "rest_on_floor": true,
+        "stationary": true,
+        "ok": true
+      },
+      {
+        "ball": "block_6",
+        "x": 5.518,
+        "y": -5.675,
+        "ground_z": 0.009,
+        "final_xyz": [
+          5.519,
+          -5.677,
+          0.108
+        ],
+        "z": 0.108,
+        "z2": 0.108,
+        "rest_on_floor": true,
+        "stationary": true,
+        "ok": true
+      },
+      {
+        "ball": "block_7",
+        "x": 3.336,
+        "y": -5.9,
+        "ground_z": 0.005,
+        "final_xyz": [
+          3.335,
+          -5.901,
+          0.104
+        ],
+        "z": 0.104,
+        "z2": 0.104,
+        "rest_on_floor": true,
+        "stationary": true,
+        "ok": true
+      },
+      {
+        "ball": "block_8",
+        "x": 4.973,
+        "y": -5.732,
+        "ground_z": 0.006,
+        "final_xyz": [
+          4.972,
+          -5.732,
+          0.106
+        ],
+        "z": 0.106,
+        "z2": 0.106,
+        "rest_on_floor": true,
+        "stationary": true,
+        "ok": true
+      },
+      {
+        "ball": "block_9",
+        "x": 2.207,
+        "y": -2.942,
+        "ground_z": -0.001,
+        "final_xyz": [
+          2.206,
+          -2.943,
+          0.098
+        ],
+        "z": 0.098,
+        "z2": 0.098,
+        "rest_on_floor": true,
+        "stationary": true,
+        "ok": true
+      },
+      {
+        "ball": "block_10",
+        "x": 0.085,
+        "y": 0.253,
+        "ground_z": -0.002,
+        "final_xyz": [
+          0.084,
+          0.255,
+          0.097
+        ],
+        "z": 0.097,
+        "z2": 0.097,
+        "rest_on_floor": true,
+        "stationary": true,
+        "ok": true
+      },
+      {
+        "ball": "block_11",
+        "x": -2.236,
+        "y": -4.857,
+        "ground_z": 0.005,
+        "final_xyz": [
+          -2.238,
+          -4.856,
+          0.104
+        ],
+        "z": 0.104,
+        "z2": 0.104,
+        "rest_on_floor": true,
+        "stationary": true,
+        "ok": true
+      },
+      {
+        "ball": "block_12",
+        "x": 4.427,
+        "y": -5.788,
+        "ground_z": 0.001,
+        "final_xyz": [
+          4.427,
+          -5.789,
+          0.101
+        ],
+        "z": 0.101,
+        "z2": 0.101,
+        "rest_on_floor": true,
+        "stationary": true,
+        "ok": true
+      },
+      {
+        "ball": "block_13",
+        "x": -2.965,
+        "y": -4.161,
+        "ground_z": 0.01,
+        "final_xyz": [
+          -2.965,
+          -4.161,
+          0.109
+        ],
+        "z": 0.109,
+        "z2": 0.109,
+        "rest_on_floor": true,
+        "stationary": true,
+        "ok": true
+      },
+      {
+        "ball": "block_14",
+        "x": -2.053,
+        "y": -3.371,
+        "ground_z": 0.016,
+        "final_xyz": [
+          -2.052,
+          -3.371,
+          0.115
+        ],
+        "z": 0.115,
+        "z2": 0.115,
+        "rest_on_floor": true,
+        "stationary": true,
+        "ok": true
+      },
+      {
+        "ball": "block_15",
+        "x": -0.064,
+        "y": 1.279,
+        "ground_z": -0.011,
+        "final_xyz": [
+          -0.064,
+          1.279,
+          0.089
+        ],
+        "z": 0.089,
+        "z2": 0.089,
+        "rest_on_floor": true,
+        "stationary": true,
+        "ok": true
+      },
+      {
+        "ball": "block_16",
+        "x": 2.605,
+        "y": -5.679,
+        "ground_z": -0.005,
+        "final_xyz": [
+          2.404,
+          -5.679,
+          0.087
+        ],
+        "z": 0.087,
+        "z2": 0.087,
+        "rest_on_floor": true,
+        "stationary": true,
+        "ok": true
+      },
+      {
+        "ball": "block_17",
+        "x": 1.76,
+        "y": -2.312,
+        "ground_z": 0.003,
+        "final_xyz": [
+          1.76,
+          -2.314,
+          0.103
+        ],
+        "z": 0.103,
+        "z2": 0.103,
+        "rest_on_floor": true,
+        "stationary": true,
+        "ok": true
+      },
+      {
+        "ball": "block_18",
+        "x": 2.654,
+        "y": -3.572,
+        "ground_z": 0.004,
+        "final_xyz": [
+          2.654,
+          -3.572,
+          0.103
+        ],
+        "z": 0.103,
+        "z2": 0.103,
+        "rest_on_floor": true,
+        "stationary": true,
+        "ok": true
+      },
+      {
+        "ball": "block_19",
+        "x": 0.271,
+        "y": -0.213,
+        "ground_z": 0.002,
+        "final_xyz": [
+          0.273,
+          -0.212,
+          0.104
+        ],
+        "z": 0.104,
+        "z2": 0.104,
+        "rest_on_floor": true,
+        "stationary": true,
+        "ok": true
+      }
+    ]
+  }
+}

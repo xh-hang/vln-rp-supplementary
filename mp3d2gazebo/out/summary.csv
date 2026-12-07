@@ -1,0 +1,2 @@
+scan,source_glb,triangles_visual,vertices_visual,collision_triangles,bbox_x_m,bbox_y_m,bbox_z_m,textures,episodes,G1,G2,G3,G4,G5_load_s,G5_rtf_mean,G6,G7,notes,parity_psnr_mean,parity_ssim_mean,parity_mean_abs_rgb,vflip_fix,world_lighting
+8194nk5LbLH,8194nk5LbLH.glb,433222,220837,99999,20.12,13.68,5.49,34,39,pass,pass,pass,pass,1.17,0.948,pass,pass,pilot; visual double-sided; GLB Z-up; textures V-flipped; parity 5 poses PSNR 25-30 SSIM 0.90-0.95,28.05,0.927,4.37,yes (Basis rows flipped in decode_basis_batch.js),"ambient 1.0, directional 0, black background"

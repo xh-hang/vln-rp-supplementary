@@ -1,17 +1,29 @@
-# Node map supplementary
+# Supplementary materials
 
-One top-level section: `node_map/`.
+Two top-level sections:
 
 ```
 .
-├── node_map/
-│   ├── results/    # GPT-5 33-episode native/node-map CSVs
-│   ├── code/       # testable node-map core + 5 passing offline tests
-│   └── replays/    # five illustrative node-map key-point pages
+├── node_map/       # GPT-5 33-episode native/node-map comparison, source and replays
+│   ├── results/
+│   ├── code/
+│   └── replays/
+├── mp3d2gazebo/    # MP3D → Gazebo Classic conversion method, model and pilot reports
+│   ├── docs/
+│   ├── tools/
+│   └── out/
 ├── README.md
 └── MANIFEST.sha256
 ```
 
-See `node_map/README.md`. Full per-decision traces are not stored in this repository; the CSVs are archived terminal metrics.
+## node_map
 
-R2R-CE, Habitat-Sim, HSGM code and model outputs retain their original licenses.
+`node_map/` contains the GPT-5 33-episode native vs node-map CSVs, testable node-map core (5 offline tests pass), and five illustrative key-point replay pages. See `node_map/README.md`.
+
+## mp3d2gazebo
+
+`mp3d2gazebo/` contains the stable MP3D → Gazebo Classic pilot conversion for scene `8194nk5LbLH`: design/pilot/parity reports, conversion tools, the runnable Gazebo model and world, Gazebo-coordinate episodes, G1–G7 machine-readable reports and key screenshots. See `mp3d2gazebo/README.md`.
+
+## Notes
+
+Full per-decision navigation traces (about 1 GB per batch) are not stored here. The MP3D input GLB is not included; the converted model is provided for direct Gazebo use. R2R-CE, Habitat-Sim, HSGM code, MP3D assets and model outputs retain their original licenses.

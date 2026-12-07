@@ -1,0 +1,34 @@
+{
+  "source_glb": "/home/hang/workspace/hsgm_repro/data/scene_datasets/mp3d/8194nk5LbLH/8194nk5LbLH.glb",
+  "triangles_raw": 216611,
+  "vertices_raw": 220837,
+  "triangles_clean": 215992,
+  "isolated_components_removed": 369,
+  "triangles_after_component_filter": 213916,
+  "triangles_final": 99999,
+  "target_faces": 100000,
+  "bbox_extent": [
+    20.118810653686523,
+    13.684899806976318,
+    5.486843392252922
+  ],
+  "collision_stl_bytes": 5000034,
+  "g4": {
+    "samples": 100000,
+    "p50": 0.0006378836114890873,
+    "p95": 0.004185009934008118,
+    "p99": 0.00827885054983197,
+    "max": 0.09211528301239014,
+    "threshold_p95": 0.05,
+    "threshold_p99": 0.15,
+    "pass": true
+  },
+  "times_s": {
+    "load_s": 0.10391378402709961,
+    "clean_s": 0.0447540283203125,
+    "components_s": 0.6495287418365479,
+    "simplify_s": 1.202707290649414,
+    "export_s": 0.015102386474609375,
+    "g4_s": 0.13676929473876953
+  }
+}

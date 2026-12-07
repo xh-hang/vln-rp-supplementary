@@ -1,0 +1,406 @@
+{
+  "summary": {
+    "scan": "8194nk5LbLH",
+    "radius": 0.2,
+    "episodes": 39,
+    "samples": 7458,
+    "floor_ok_frac": 0.7285,
+    "clearance_p05": 0.086,
+    "clearance_p50": 0.523,
+    "narrow_frac": 0.1167,
+    "episodes_with_stairs": 21,
+    "pass": false
+  },
+  "episodes": [
+    {
+      "episode_id": 220,
+      "samples": 271,
+      "floor_ok_frac": 0.6273,
+      "clearance_min": 0.261,
+      "clearance_p05": 0.456,
+      "clearance_mean": 0.709,
+      "stairs": true,
+      "narrow_frac": 0.0
+    },
+    {
+      "episode_id": 221,
+      "samples": 271,
+      "floor_ok_frac": 0.6273,
+      "clearance_min": 0.261,
+      "clearance_p05": 0.456,
+      "clearance_mean": 0.709,
+      "stairs": true,
+      "narrow_frac": 0.0
+    },
+    {
+      "episode_id": 222,
+      "samples": 271,
+      "floor_ok_frac": 0.6273,
+      "clearance_min": 0.261,
+      "clearance_p05": 0.456,
+      "clearance_mean": 0.709,
+      "stairs": true,
+      "narrow_frac": 0.0
+    },
+    {
+      "episode_id": 289,
+      "samples": 123,
+      "floor_ok_frac": 1.0,
+      "clearance_min": 0.086,
+      "clearance_p05": 0.144,
+      "clearance_mean": 0.508,
+      "stairs": false,
+      "narrow_frac": 0.0976
+    },
+    {
+      "episode_id": 290,
+      "samples": 123,
+      "floor_ok_frac": 1.0,
+      "clearance_min": 0.086,
+      "clearance_p05": 0.144,
+      "clearance_mean": 0.508,
+      "stairs": false,
+      "narrow_frac": 0.0976
+    },
+    {
+      "episode_id": 291,
+      "samples": 123,
+      "floor_ok_frac": 1.0,
+      "clearance_min": 0.086,
+      "clearance_p05": 0.144,
+      "clearance_mean": 0.508,
+      "stairs": false,
+      "narrow_frac": 0.0976
+    },
+    {
+      "episode_id": 349,
+      "samples": 290,
+      "floor_ok_frac": 0.7793,
+      "clearance_min": 0.003,
+      "clearance_p05": 0.085,
+      "clearance_mean": 0.473,
+      "stairs": true,
+      "narrow_frac": 0.1379
+    },
+    {
+      "episode_id": 350,
+      "samples": 290,
+      "floor_ok_frac": 0.7793,
+      "clearance_min": 0.003,
+      "clearance_p05": 0.085,
+      "clearance_mean": 0.473,
+      "stairs": true,
+      "narrow_frac": 0.1379
+    },
+    {
+      "episode_id": 351,
+      "samples": 290,
+      "floor_ok_frac": 0.7793,
+      "clearance_min": 0.003,
+      "clearance_p05": 0.085,
+      "clearance_mean": 0.473,
+      "stairs": true,
+      "narrow_frac": 0.1379
+    },
+    {
+      "episode_id": 400,
+      "samples": 118,
+      "floor_ok_frac": 0.7373,
+      "clearance_min": 0.441,
+      "clearance_p05": 0.464,
+      "clearance_mean": 0.564,
+      "stairs": true,
+      "narrow_frac": 0.0
+    },
+    {
+      "episode_id": 401,
+      "samples": 118,
+      "floor_ok_frac": 0.7373,
+      "clearance_min": 0.441,
+      "clearance_p05": 0.464,
+      "clearance_mean": 0.564,
+      "stairs": true,
+      "narrow_frac": 0.0
+    },
+    {
+      "episode_id": 402,
+      "samples": 118,
+      "floor_ok_frac": 0.7373,
+      "clearance_min": 0.441,
+      "clearance_p05": 0.464,
+      "clearance_mean": 0.564,
+      "stairs": true,
+      "narrow_frac": 0.0
+    },
+    {
+      "episode_id": 730,
+      "samples": 216,
+      "floor_ok_frac": 0.8472,
+      "clearance_min": 0.003,
+      "clearance_p05": 0.057,
+      "clearance_mean": 0.459,
+      "stairs": false,
+      "narrow_frac": 0.1852
+    },
+    {
+      "episode_id": 731,
+      "samples": 216,
+      "floor_ok_frac": 0.8472,
+      "clearance_min": 0.003,
+      "clearance_p05": 0.057,
+      "clearance_mean": 0.459,
+      "stairs": false,
+      "narrow_frac": 0.1852
+    },
+    {
+      "episode_id": 732,
+      "samples": 216,
+      "floor_ok_frac": 0.8472,
+      "clearance_min": 0.003,
+      "clearance_p05": 0.057,
+      "clearance_mean": 0.459,
+      "stairs": false,
+      "narrow_frac": 0.1852
+    },
+    {
+      "episode_id": 919,
+      "samples": 182,
+      "floor_ok_frac": 0.8571,
+      "clearance_min": 0.012,
+      "clearance_p05": 0.061,
+      "clearance_mean": 0.672,
+      "stairs": false,
+      "narrow_frac": 0.1758
+    },
+    {
+      "episode_id": 920,
+      "samples": 182,
+      "floor_ok_frac": 0.8571,
+      "clearance_min": 0.012,
+      "clearance_p05": 0.061,
+      "clearance_mean": 0.672,
+      "stairs": false,
+      "narrow_frac": 0.1758
+    },
+    {
+      "episode_id": 921,
+      "samples": 182,
+      "floor_ok_frac": 0.8571,
+      "clearance_min": 0.012,
+      "clearance_p05": 0.061,
+      "clearance_mean": 0.672,
+      "stairs": false,
+      "narrow_frac": 0.1758
+    },
+    {
+      "episode_id": 1078,
+      "samples": 216,
+      "floor_ok_frac": 0.9259,
+      "clearance_min": 0.001,
+      "clearance_p05": 0.027,
+      "clearance_mean": 0.5,
+      "stairs": false,
+      "narrow_frac": 0.2315
+    },
+    {
+      "episode_id": 1079,
+      "samples": 216,
+      "floor_ok_frac": 0.9259,
+      "clearance_min": 0.001,
+      "clearance_p05": 0.027,
+      "clearance_mean": 0.5,
+      "stairs": false,
+      "narrow_frac": 0.2315
+    },
+    {
+      "episode_id": 1080,
+      "samples": 216,
+      "floor_ok_frac": 0.9259,
+      "clearance_min": 0.001,
+      "clearance_p05": 0.027,
+      "clearance_mean": 0.5,
+      "stairs": false,
+      "narrow_frac": 0.2315
+    },
+    {
+      "episode_id": 1147,
+      "samples": 168,
+      "floor_ok_frac": 0.756,
+      "clearance_min": 0.0,
+      "clearance_p05": 0.02,
+      "clearance_mean": 0.371,
+      "stairs": false,
+      "narrow_frac": 0.369
+    },
+    {
+      "episode_id": 1148,
+      "samples": 168,
+      "floor_ok_frac": 0.756,
+      "clearance_min": 0.0,
+      "clearance_p05": 0.02,
+      "clearance_mean": 0.371,
+      "stairs": false,
+      "narrow_frac": 0.369
+    },
+    {
+      "episode_id": 1149,
+      "samples": 168,
+      "floor_ok_frac": 0.756,
+      "clearance_min": 0.0,
+      "clearance_p05": 0.02,
+      "clearance_mean": 0.371,
+      "stairs": false,
+      "narrow_frac": 0.369
+    },
+    {
+      "episode_id": 1210,
+      "samples": 145,
+      "floor_ok_frac": 0.4759,
+      "clearance_min": 0.441,
+      "clearance_p05": 0.469,
+      "clearance_mean": 0.541,
+      "stairs": true,
+      "narrow_frac": 0.0
+    },
+    {
+      "episode_id": 1211,
+      "samples": 145,
+      "floor_ok_frac": 0.4759,
+      "clearance_min": 0.441,
+      "clearance_p05": 0.469,
+      "clearance_mean": 0.541,
+      "stairs": true,
+      "narrow_frac": 0.0
+    },
+    {
+      "episode_id": 1212,
+      "samples": 145,
+      "floor_ok_frac": 0.4759,
+      "clearance_min": 0.441,
+      "clearance_p05": 0.469,
+      "clearance_mean": 0.541,
+      "stairs": true,
+      "narrow_frac": 0.0
+    },
+    {
+      "episode_id": 1234,
+      "samples": 243,
+      "floor_ok_frac": 0.6872,
+      "clearance_min": 0.372,
+      "clearance_p05": 0.436,
+      "clearance_mean": 0.552,
+      "stairs": true,
+      "narrow_frac": 0.0
+    },
+    {
+      "episode_id": 1235,
+      "samples": 243,
+      "floor_ok_frac": 0.6872,
+      "clearance_min": 0.372,
+      "clearance_p05": 0.436,
+      "clearance_mean": 0.552,
+      "stairs": true,
+      "narrow_frac": 0.0
+    },
+    {
+      "episode_id": 1236,
+      "samples": 243,
+      "floor_ok_frac": 0.6872,
+      "clearance_min": 0.372,
+      "clearance_p05": 0.436,
+      "clearance_mean": 0.552,
+      "stairs": true,
+      "narrow_frac": 0.0
+    },
+    {
+      "episode_id": 1507,
+      "samples": 185,
+      "floor_ok_frac": 0.4541,
+      "clearance_min": 0.261,
+      "clearance_p05": 0.445,
+      "clearance_mean": 0.621,
+      "stairs": true,
+      "narrow_frac": 0.0
+    },
+    {
+      "episode_id": 1508,
+      "samples": 185,
+      "floor_ok_frac": 0.4541,
+      "clearance_min": 0.261,
+      "clearance_p05": 0.445,
+      "clearance_mean": 0.621,
+      "stairs": true,
+      "narrow_frac": 0.0
+    },
+    {
+      "episode_id": 1509,
+      "samples": 185,
+      "floor_ok_frac": 0.4541,
+      "clearance_min": 0.261,
+      "clearance_p05": 0.445,
+      "clearance_mean": 0.621,
+      "stairs": true,
+      "narrow_frac": 0.0
+    },
+    {
+      "episode_id": 1591,
+      "samples": 189,
+      "floor_ok_frac": 0.8201,
+      "clearance_min": 0.0,
+      "clearance_p05": 0.025,
+      "clearance_mean": 0.487,
+      "stairs": false,
+      "narrow_frac": 0.2857
+    },
+    {
+      "episode_id": 1592,
+      "samples": 189,
+      "floor_ok_frac": 0.8201,
+      "clearance_min": 0.0,
+      "clearance_p05": 0.025,
+      "clearance_mean": 0.487,
+      "stairs": false,
+      "narrow_frac": 0.2857
+    },
+    {
+      "episode_id": 1593,
+      "samples": 189,
+      "floor_ok_frac": 0.8201,
+      "clearance_min": 0.0,
+      "clearance_p05": 0.025,
+      "clearance_mean": 0.487,
+      "stairs": false,
+      "narrow_frac": 0.2857
+    },
+    {
+      "episode_id": 1693,
+      "samples": 140,
+      "floor_ok_frac": 0.4571,
+      "clearance_min": 0.261,
+      "clearance_p05": 0.393,
+      "clearance_mean": 0.651,
+      "stairs": true,
+      "narrow_frac": 0.0
+    },
+    {
+      "episode_id": 1694,
+      "samples": 140,
+      "floor_ok_frac": 0.4571,
+      "clearance_min": 0.261,
+      "clearance_p05": 0.393,
+      "clearance_mean": 0.651,
+      "stairs": true,
+      "narrow_frac": 0.0
+    },
+    {
+      "episode_id": 1695,
+      "samples": 140,
+      "floor_ok_frac": 0.4571,
+      "clearance_min": 0.261,
+      "clearance_p05": 0.393,
+      "clearance_mean": 0.651,
+      "stairs": true,
+      "narrow_frac": 0.0
+    }
+  ]
+}

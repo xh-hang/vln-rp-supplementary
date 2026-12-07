@@ -1,0 +1,87 @@
+[
+  {
+    "episode_id": 220,
+    "ok": true,
+    "pose": [
+      2.802,
+      -3.782,
+      0.099,
+      1.348
+    ],
+    "psnr": 28.53,
+    "ssim": 0.9274,
+    "mean_abs_rgb": 4.4,
+    "grad_corr": 0.898,
+    "gazebo_mean": 139.3,
+    "habitat_mean": 140.2,
+    "side": "out/screenshots/mp3d_8194nk5LbLH/parity0_side.png"
+  },
+  {
+    "episode_id": 289,
+    "ok": true,
+    "pose": [
+      -6.484,
+      -2.579,
+      0.099,
+      -2.158
+    ],
+    "psnr": 30.08,
+    "ssim": 0.9508,
+    "mean_abs_rgb": 3.26,
+    "grad_corr": 0.926,
+    "gazebo_mean": 111.6,
+    "habitat_mean": 111.9,
+    "side": "out/screenshots/mp3d_8194nk5LbLH/parity1_side.png"
+  },
+  {
+    "episode_id": 349,
+    "ok": true,
+    "pose": [
+      8.676,
+      -4.811,
+      1.311,
+      -2.859
+    ],
+    "psnr": 25.04,
+    "ssim": 0.923,
+    "mean_abs_rgb": 5.23,
+    "grad_corr": 0.915,
+    "gazebo_mean": 114.5,
+    "habitat_mean": 114.2,
+    "side": "out/screenshots/mp3d_8194nk5LbLH/parity2_side.png"
+  },
+  {
+    "episode_id": 730,
+    "ok": true,
+    "pose": [
+      5.518,
+      -5.675,
+      0.099,
+      -2.147
+    ],
+    "psnr": 27.06,
+    "ssim": 0.9323,
+    "mean_abs_rgb": 4.23,
+    "grad_corr": 0.931,
+    "gazebo_mean": 83.8,
+    "habitat_mean": 84.0,
+    "side": "out/screenshots/mp3d_8194nk5LbLH/parity3_side.png"
+  },
+  {
+    "episode_id": 919,
+    "ok": true,
+    "pose": [
+      -0.214,
+      2.305,
+      0.099,
+      2.886
+    ],
+    "psnr": 29.56,
+    "ssim": 0.901,
+    "mean_abs_rgb": 4.71,
+    "grad_corr": 0.883,
+    "gazebo_mean": 107.8,
+    "habitat_mean": 108.5,
+    "side": "out/screenshots/mp3d_8194nk5LbLH/parity4_side.png"
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "scan": "8194nk5LbLH",
+  "method": "waypoint support/clearance + 0.1m grid free-space connectivity (robot radius 0.2 m)",
+  "waypoints": {
+    "count": 186,
+    "floor_support_within_0.15m": 0.9194,
+    "floor_offset_p05_p50_p95": [
+      -0.279,
+      -0.094,
+      -0.07
+    ],
+    "clearance_min": 0.48,
+    "clearance_p05": 0.48,
+    "clearance_p50": 0.634,
+    "clearance_ge_0.2_frac": 1.0
+  },
+  "grid_connectivity": {
+    "flat_distinct_episodes": 5,
+    "connected": 5,
+    "episodes": [
+      289,
+      730,
+      919,
+      1147,
+      1591
+    ],
+    "resolution_m": 0.1
+  },
+  "stairs": {
+    "episodes_with_stairs": 21,
+    "total_episodes": 39,
+    "note": "wheeled robots cannot climb stairs; legged robots may. One stair-top waypoint (8.63,-1.77,3.08) is 0.28 m above the scan floor (navmesh vs visual offset); planar waypoint followers unaffected."
+  },
+  "physics": {
+    "G4_collision_p95_m": 0.0042,
+    "G4_p99_m": 0.0083,
+    "G6_boxes_rest": 20,
+    "G6_total": 20,
+    "G3_start_floor_pass_frac": 1.0,
+    "G5_rtf_mean": 0.948
+  },
+  "verdict": "usable for planar robot navigation on flat floors; stairs are a robot-locomotion limitation, not a mesh defect. Final confirmation should run the actual nav stack (costmap/planner) in Gazebo."
+}

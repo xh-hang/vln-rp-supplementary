@@ -1,0 +1,44 @@
+{
+  "scan": "8194nk5LbLH",
+  "G1": {
+    "textures_referenced": 34,
+    "textures_missing": [],
+    "non_ascii_files": [],
+    "sdf_xml_parse_ok": true,
+    "sdf_xml_error": null,
+    "pass": true
+  },
+  "G2": {
+    "collision_triangles": 99999,
+    "target": 100000,
+    "bbox_extent": [
+      20.118810653686523,
+      13.684899806976318,
+      5.486843392252922
+    ],
+    "scale_ok": true,
+    "faces_ok": true,
+    "pass": true
+  },
+  "G3": {
+    "episodes": 39,
+    "ray_misses": 0,
+    "mean_offset": -0.09247952241163987,
+    "p95_abs": 0.11065673828125,
+    "pass_rate": 1.0,
+    "identity_control_pass_rate": 0.0,
+    "yaw_deg_min": -163.79696401285005,
+    "yaw_deg_max": 165.33122814890243,
+    "pass": true
+  },
+  "G4": {
+    "samples": 100000,
+    "p50": 0.0006378836114890873,
+    "p95": 0.004185009934008118,
+    "p99": 0.00827885054983197,
+    "max": 0.09211528301239014,
+    "threshold_p95": 0.05,
+    "threshold_p99": 0.15,
+    "pass": true
+  }
+}
