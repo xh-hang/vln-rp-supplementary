@@ -1,0 +1,140 @@
+{
+  "scene": "fixture",
+  "grid": {
+    "origin": [
+      0.0,
+      0.0
+    ],
+    "res": 0.05,
+    "nx": 80,
+    "ny": 80
+  },
+  "floors": [
+    {
+      "id": 0,
+      "z": 0.1
+    }
+  ],
+  "rooms": [
+    {
+      "id": 0,
+      "centroid": [
+        0.8,
+        0.8,
+        0.1
+      ],
+      "area": 8.0,
+      "floor": 0
+    },
+    {
+      "id": 1,
+      "centroid": [
+        3.2,
+        2.0,
+        0.1
+      ],
+      "area": 4.0,
+      "floor": 0
+    }
+  ],
+  "nodes": [
+    {
+      "id": 1,
+      "xyz": [
+        0.2,
+        0.2,
+        0.1
+      ],
+      "floor": 0,
+      "room": 0,
+      "clearance": 0.6,
+      "portal": false,
+      "neighbors": [
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": 2,
+      "xyz": [
+        1.0,
+        0.2,
+        0.1
+      ],
+      "floor": 0,
+      "room": 0,
+      "clearance": 0.5,
+      "portal": false,
+      "neighbors": [
+        1,
+        5
+      ]
+    },
+    {
+      "id": 3,
+      "xyz": [
+        0.2,
+        1.0,
+        0.1
+      ],
+      "floor": 0,
+      "room": 0,
+      "clearance": 0.5,
+      "portal": false,
+      "neighbors": [
+        1
+      ]
+    },
+    {
+      "id": 4,
+      "xyz": [
+        3.0,
+        0.2,
+        0.1
+      ],
+      "floor": 0,
+      "room": 1,
+      "clearance": 0.5,
+      "portal": false,
+      "neighbors": [
+        5
+      ]
+    },
+    {
+      "id": 5,
+      "xyz": [
+        2.0,
+        0.2,
+        0.1
+      ],
+      "floor": 0,
+      "room": 0,
+      "clearance": 0.6,
+      "portal": true,
+      "neighbors": [
+        1,
+        2,
+        4
+      ]
+    }
+  ],
+  "edges": [],
+  "meta": {
+    "built_at": "2026-12-07T00:00:00",
+    "collision_sha256": "fixture",
+    "robot_radius": 0.4,
+    "spacing_m": 0.8,
+    "knn": 8
+  },
+  "nav2_map": {
+    "pgm": "occupancy.pgm",
+    "yaml": "occupancy.yaml",
+    "resolution": 0.05,
+    "origin": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

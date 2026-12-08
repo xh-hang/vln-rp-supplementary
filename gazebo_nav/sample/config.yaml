@@ -1,0 +1,32 @@
+{
+  "scan": "8194nk5LbLH",
+  "input_glb": "/home/hang/workspace/hsgm_repro/data/scene_datasets/mp3d/8194nk5LbLH/8194nk5LbLH.glb",
+  "input_frame": "Z-up, metres (verified empirically)",
+  "sdf_pose_rotation": 0.0,
+  "collision_faces_target": 100000,
+  "world_ambient": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "world_directional_diffuse": [
+    0,
+    0,
+    0,
+    1
+  ],
+  "world_shadows": false,
+  "note": "Parity with Habitat: textures are baked, so ambient=1.0 and no directional light; background black to match Habitat holes. Textures decoded from Basis are flipped vertically (see decode_basis_batch.js).",
+  "host_os": "Ubuntu 22.04.5 LTS",
+  "generated_at": "2026-12-04T22:27:18",
+  "tool_versions": {
+    "python": "3.9.23",
+    "open3d": "0.19.0",
+    "node": "v22.23.5",
+    "transcoder": "three.js r187 basis_transcoder.wasm",
+    "gazebo": "Gazebo multi-robot simulator, version 11.10.2",
+    "gcc": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+    "cmake_used_only_for_tools": "3.22.1 (extracted local, not required at runtime)"
+  }
+}

@@ -1,0 +1,8 @@
+graph_json: ""
+occupancy_pgm: ""
+occupancy_yaml: ""
+instruction: ""
+run_dir: ""
+nav_action: "/navigate_to_pose"
+max_decisions: 20
+max_api_calls: 30

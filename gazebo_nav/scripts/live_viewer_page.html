@@ -1,0 +1,224 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live Gazebo BEV</title>
+<style>
+:root{--bg:#090f12;--panel:#0e181d;--line:#1f353b;--fg:#e7f0f0;--muted:#8ba0a2;--accent:#2fd4b0;--warn:#f2b45a}
+*{box-sizing:border-box}
+body{margin:0;padding:16px;background:var(--bg);color:var(--fg);font:14px/1.5 Inter,system-ui,sans-serif}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+h1{font:600 26px "Space Grotesk",Inter,sans-serif;margin:0;letter-spacing:-.02em}
+.chip{border:1px solid var(--line);border-radius:999px;padding:3px 9px;font:11px ui-monospace,monospace;color:var(--muted)}
+.live{color:var(--accent);border-color:var(--accent)}
+.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 12px}
+.bar button{border:1px solid var(--line);background:#102027;color:var(--fg);border-radius:8px;padding:4px 10px;font:12px ui-monospace,monospace;cursor:pointer}
+.bar button:hover{border-color:var(--accent);color:var(--accent)}
+.bar .hint{font:11px ui-monospace,monospace;color:var(--muted)}
+.board{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;min-width:0;flex:0 0 calc(50% - 14px);display:flex;flex-direction:column}
+.panel.big{position:fixed;inset:0;z-index:60;flex:none;border-radius:0;background:#05090b}
+.panel.big img{max-height:calc(100vh - 40px);object-fit:contain}
+.ph{display:flex;align-items:center;gap:8px;padding:4px 8px;border-bottom:1px solid var(--line);cursor:grab;user-select:none}
+.ph h2{flex:1;margin:0;font:11px ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ph .ctl{display:flex;align-items:center;gap:6px}
+.ph .wv{min-width:26px;text-align:center;font:11px ui-monospace,monospace;color:var(--fg)}
+.ph button{border:1px solid var(--line);background:none;color:var(--muted);border-radius:6px;padding:1px 6px;font-size:11px;cursor:pointer}
+.ph button:hover{color:var(--accent);border-color:var(--accent)}
+.panel img{display:block;width:100%;height:auto;background:#0a1519}
+.panel.drag{outline:2px dashed var(--accent)}
+.row2{display:flex;gap:14px;flex-wrap:wrap;margin-top:14px}
+.row2 .panel{flex:1 1 320px}
+.body{padding:10px 12px;font:12px/1.55 ui-monospace,monospace;color:var(--muted);white-space:pre-wrap;word-break:break-word}
+.body b{color:var(--fg);font-weight:500}
+.instruction{font:15px/1.5 Inter,sans-serif;color:var(--fg)}
+@media(max-width:900px){.panel{flex:0 0 100%!important}}
+</style></head><body>
+<div class="top"><div><span class="chip live">● LIVE</span> <span class="chip" id="ep">ep1148</span> <span class="chip" id="run">run</span></div>
+<h1>Live Gazebo BEV</h1><span class="chip" id="status">connecting…</span></div>
+<div class="bar">
+ <span class="hint">布局:</span>
+ <button data-preset="two">双列</button>
+ <button data-preset="three">三列</button>
+ <button data-preset="one">单列</button>
+ <button id="reset">重置布局</button>
+ <span class="hint">拖动标题栏排序 · 滑块调每个图宽度 · ⤢ 放大 · Esc 还原 · 路径：黄=全局 紫=局部</span>
+</div>
+<div class="board" id="board">
+ <div class="panel" data-key="llmbev">
+  <div class="ph" draggable="true"><h2>LLM BEV · 决策输入</h2>
+   <span class="ctl"><button class="minus" title="缩小">−</button><span class="wv">50</span><button class="plus" title="放大">+</button><button class="full" title="放大/还原">⤢</button></span></div>
+  <img id="llmbev" src="/llm_bev.jpg" alt="LLM BEV">
+ </div>
+ <div class="panel" data-key="navmap">
+  <div class="ph" draggable="true"><h2>SLAM 导航图 · costmap + scan + plan</h2>
+   <span class="ctl"><button class="minus" title="缩小">−</button><span class="wv">50</span><button class="plus" title="放大">+</button><button class="full" title="放大/还原">⤢</button></span></div>
+  <img id="navmap" src="/frame/navmap.jpg" alt="SLAM nav map">
+ </div>
+ <div class="panel" data-key="bev">
+  <div class="ph" draggable="true"><h2>离线场景图 · occupancy + global nodes</h2>
+   <span class="ctl"><button class="minus" title="缩小">−</button><span class="wv">50</span><button class="plus" title="放大">+</button><button class="full" title="放大/还原">⤢</button></span></div>
+  <img id="bev" src="/frame/bev.jpg" alt="offline scene graph">
+ </div>
+ <div class="panel" data-key="front">
+  <div class="ph" draggable="true"><h2>Gazebo · front</h2>
+   <span class="ctl"><button class="minus" title="缩小">−</button><span class="wv">33</span><button class="plus" title="放大">+</button><button class="full" title="放大/还原">⤢</button></span></div>
+  <img id="front" src="/frame/front.jpg" alt="front camera">
+ </div>
+ <div class="panel" data-key="left">
+  <div class="ph" draggable="true"><h2>Gazebo · left</h2>
+   <span class="ctl"><button class="minus" title="缩小">−</button><span class="wv">33</span><button class="plus" title="放大">+</button><button class="full" title="放大/还原">⤢</button></span></div>
+  <img id="left" src="/frame/left.jpg" alt="left camera">
+ </div>
+ <div class="panel" data-key="right">
+  <div class="ph" draggable="true"><h2>Gazebo · right</h2>
+   <span class="ctl"><button class="minus" title="缩小">−</button><span class="wv">33</span><button class="plus" title="放大">+</button><button class="full" title="放大/还原">⤢</button></span></div>
+  <img id="right" src="/frame/right.jpg" alt="right camera">
+ </div>
+</div>
+<div class="row2">
+ <div class="panel"><div class="ph"><h2>Instruction</h2></div><div class="body instruction" id="instr">—</div></div>
+ <div class="panel"><div class="ph"><h2>State</h2></div><div class="body" id="state">—</div></div>
+</div>
+<script>
+const KEY = 'liveview.layout.v2';
+const board = document.getElementById('board');
+const DEFAULTS = {navmap: 50, bev: 50, front: 33, left: 33, right: 33};
+
+function panelByKey(k) {
+  return board.querySelector('.panel[data-key="' + k + '"]');
+}
+function setW(p, w) {
+  p.dataset.w = w;
+  p.style.flexBasis = 'calc(' + w + '% - 14px)';
+  const v = p.querySelector('.wv');
+  if (v) v.textContent = w;
+}
+function save() {
+  try {
+    const st = [...board.querySelectorAll('.panel')].map(p => ({
+      key: p.dataset.key, w: Number(p.dataset.w) || 50
+    }));
+    localStorage.setItem(KEY, JSON.stringify(st));
+  } catch (e) {}
+}
+function apply(st) {
+  st.forEach(it => {
+    const p = panelByKey(it.key);
+    if (!p) return;
+    board.appendChild(p);
+    setW(p, it.w);
+  });
+}
+function load() {
+  let st = null;
+  try { st = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
+  const keys = [...board.querySelectorAll('.panel')].map(p => p.dataset.key);
+  const ok = Array.isArray(st) && st.length === keys.length &&
+             st.every(it => panelByKey(it.key)) &&
+             st.map(it => it.key).sort().join() === keys.sort().join();
+  if (!ok) {
+    st = [...board.querySelectorAll('.panel')].map(p => ({
+      key: p.dataset.key, w: DEFAULTS[p.dataset.key] || 50
+    }));
+  }
+  apply(st);
+}
+load();
+
+board.querySelectorAll('.panel').forEach(p => {
+  const minus = p.querySelector('.minus');
+  const plus = p.querySelector('.plus');
+  if (minus) minus.addEventListener('click', e => {
+    e.stopPropagation();
+    setW(p, Math.max(20, (Number(p.dataset.w) || 50) - 2));
+    save();
+  });
+  if (plus) plus.addEventListener('click', e => {
+    e.stopPropagation();
+    setW(p, Math.min(100, (Number(p.dataset.w) || 50) + 2));
+    save();
+  });
+
+  p.querySelector('.full').addEventListener('click', e => {
+    e.stopPropagation();
+    p.classList.toggle('big');
+  });
+
+  const ph = p.querySelector('.ph');
+  ph.addEventListener('dragstart', e => {
+    if (e.target.closest && e.target.closest('.ctl')) {
+      e.preventDefault();
+      return;
+    }
+    e.dataTransfer.setData('text/plain', p.dataset.key);
+    e.dataTransfer.effectAllowed = 'move';
+    p.classList.add('drag');
+  });
+  ph.addEventListener('dragend', () => p.classList.remove('drag'));
+  p.addEventListener('dragover', e => e.preventDefault());
+  p.addEventListener('drop', e => {
+    e.preventDefault();
+    const k = e.dataTransfer.getData('text/plain');
+    const src = panelByKey(k);
+    if (!src || src === p) return;
+    const ps = [...board.querySelectorAll('.panel')];
+    if (ps.indexOf(src) < ps.indexOf(p)) board.insertBefore(src, p.nextSibling);
+    else board.insertBefore(src, p);
+    save();
+  });
+});
+
+document.querySelectorAll('[data-preset]').forEach(b => {
+  b.addEventListener('click', () => {
+    const w = b.dataset.preset === 'one' ? 100 : b.dataset.preset === 'three' ? 33 : 50;
+    board.querySelectorAll('.panel').forEach(p => setW(p, w));
+    save();
+  });
+});
+document.getElementById('reset').addEventListener('click', () => {
+  try { localStorage.removeItem(KEY); } catch (e) {}
+  location.reload();
+});
+window.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    document.querySelectorAll('.panel.big').forEach(p => p.classList.remove('big'));
+  }
+});
+
+function refreshImages(){
+  const now = Date.now();
+  [['navmap','/frame/navmap.jpg'],['bev','/frame/bev.jpg'],
+   ['front','/frame/front.jpg'],['left','/frame/left.jpg'],
+   ['right','/frame/right.jpg']].forEach(([id,url]) => {
+    const im = document.getElementById(id);
+    if (im) im.src = url + '?t=' + now;
+  });
+}
+refreshImages();
+setInterval(refreshImages, 300);
+
+async function tick(){
+ try{
+  const r=await fetch('/state.json',{cache:'no-store'}); const s=await r.json();
+  document.getElementById('instr').textContent=s.instruction||'—';
+  const d=s.last_decision||{}; const st=s.status||{}; const nm=s.navmap||{};
+  const p=s.pose||[];
+  document.getElementById('state').innerHTML=
+   'outcome: <b>'+(st.outcome||st.state||'running')+'</b>\n'+
+   'decisions: <b>'+(s.decisions||0)+'</b>\n'+
+   'pose: <b>'+(p.length?p[0].toFixed(2)+', '+p[1].toFixed(2):'—')+'</b>\n'+
+   'action: <b>'+(d.action||'—')+(d.turn?' '+d.turn:'')+'</b>\n'+
+   'target: <b>'+((d.waypoint_id??d.node_id)??'—')+'</b> '+(s.target_dist==null?'':'dist '+s.target_dist.toFixed(2)+' m, bearing '+s.target_bearing_deg.toFixed(0)+'°')+'\n'+
+   'reason: '+(d.reason||'—')+'\n'+
+   'fallback: <b>'+(d.fallback?'yes':'no')+'</b>\n'+
+   'path: <b>'+(s.path_len??0).toFixed(2)+' m</b>\n'+
+   'goal dist: <b>'+(s.final_dist==null?'—':s.final_dist.toFixed(2)+' m')+'</b>\n'+
+   'costmap: '+(nm.age_s==null?'—':nm.age_s.toFixed(1)+' s ago')+'  free <b>'+(nm.free_pct??'—')+'%</b>  lethal <b>'+(nm.lethal_pct??'—')+'%</b>\n'+
+   'local: '+(nm.local_age_s==null?'—':nm.local_age_s.toFixed(1)+' s, '+(nm.local_w&&nm.local_res?(nm.local_w*nm.local_res).toFixed(2):'—')+' m')+'  scan: '+(nm.scan_age_s==null?'—':nm.scan_age_s.toFixed(1)+' s');
+  document.getElementById('status').textContent=st.outcome||st.state||'running';
+  const rn=document.getElementById('run'); if(rn&&s.run) rn.textContent=s.run;
+  const lb=document.getElementById('llmbev');
+  if(lb) lb.src='/llm_bev.jpg?t='+Date.now();
+ }catch(e){document.getElementById('status').textContent='offline';}
+}
+setInterval(tick,1000); tick();
+</script></body></html>
