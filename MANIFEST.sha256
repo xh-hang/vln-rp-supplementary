@@ -1,5 +1,5 @@
 45c2ac066233448b9f115277b9f88900465ca4d5daebbc63336e1a45d4c23d8f  ./gazebo_nav/docs/design.md
-45e6b8d4775bf63bb72a9d8b0a824393d89dd035b821c6a844d05028d0ab7f3f  ./gazebo_nav/docs/repro-results.md
+a6007c1987747772ce0875519b07d8481c2c8cc3335eefafc3c38980368de5fb  ./gazebo_nav/docs/repro-results.md
 ae57182f6542a3c2b9222d195c3255413e6dea334f008a3c5bfaefda01183267  ./gazebo_nav/navcore/accum_graph.py
 f2e24934642ca3d90052d7d3ef720cc0a6b35b55b74b6556746559a2c6842b39  ./gazebo_nav/navcore/deepseek_client.py
 04f7fa815d7cd3aa1f78cc8de36345e8b1d97c40313b2c456506dc2805063036  ./gazebo_nav/navcore/geometry.py
@@ -193,4 +193,4 @@ f8ed77efcd31d22f2ea0046090a2d69f06493b70943b143aedf2d9ce57c5d649  ./node_map/res
 19d6acd334e0bb50abd902091f484baf4566d4177c17b1f3b30d62e1a8e943c5  ./node_map/results/native-gpt5-33.csv
 4090478ea2aa79eb7eebc690b7b67cdbc57d4d8ae6b095ba7e0cf05ff1f334f6  ./node_map/results/node-map-gpt5-33.csv
 589074b26bd97b0d303fcc261ec80d1f317edbaac22b59761cad8b60fcdd442d  ./node_map/results/summary.md
-3bad7aedf95b9e3785c4a29137b7931e8816c45e7cdab010ef3de1aa5de2c0d7  ./README.md
+a54eb81be96ffa01ed4aa24559f08e0c9ac6c464efb5191df526487748e16fb6  ./README.md

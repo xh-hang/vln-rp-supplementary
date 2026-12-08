@@ -56,3 +56,18 @@ planner 竞争），随后自动激活 Nav2 lifecycle（必要时）。
 - 语义检测为 YOLOE open-vocabulary（couch/fireplace/counter 等），属于在线检测，
   不使用仿真真值。
 - 本结果为 Stage A（planar probe）；GO2 外观模型（Stage B）与更多路线的扫描仍待执行。
+
+## 基线版本（累积全局节点图 + 原生 STOP）— vln47
+
+这一版代码方案冻结为**基线**（tag `baseline-accum-native-stop-v1`）：
+
+- 地图/决策表示：**累积全局节点图**（4.3.1，`AccumGraph`，节点/边仅来自已探索区域；候选=累积图局部可达节点）；
+- 决策输入：三张第一视角图（front 原始，left/right 标签）+ 节点图 JSON（`map_graph`/`waypoints`/`objects_nearby`/`subtasks`/`anchor_graph`/`structural_graph`）；默认不传 BEV 图（`decision_views=hsgm` 可切回 BEV 版）；
+- **原生 STOP**：模型输出 -1 即停止，直接执行，无外部停止门控/否决（与 VLN-CE/HSGM 一致）；
+- 子任务：**指令分句**（不再由模型自拟），中间子任务 -1 直接接受；
+- 语义：YOLOE（`stool` 词表、imgsz 1280、conf 0.25；侧视/前视在线检测）；
+- 执行：Nav2（静态地图直发 + scan costmap，inflation 0.25/0.40 局部、0.25/0.60 全局），导航停滞看门狗（15 s 无位移 → 取消+清图+后退）、lethal 脱困、目标回拉；
+- 不使用评估目标提示（无 goal hint）。
+
+vln47（ep1148）结果：**success_stop，final_dist 0.634 m，r2r/strict = true，path 10.46 m，15 次决策，329 s**。
+模型在最后一次决策给出原生 stop："The nearest barstool is approximately 1.0 m ahead, and the bar counter is..."。
