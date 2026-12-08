@@ -61,8 +61,8 @@ planner 竞争），随后自动激活 Nav2 lifecycle（必要时）。
 
 这一版代码方案冻结为**基线**（tag `baseline-accum-native-stop-v1`）：
 
-- 地图/决策表示：**累积全局节点图**（4.3.1，`AccumGraph`，节点/边仅来自已探索区域；候选=累积图局部可达节点）；
-- 决策输入：三张第一视角图（front 原始，left/right 标签）+ 节点图 JSON（`map_graph`/`waypoints`/`objects_nearby`/`subtasks`/`anchor_graph`/`structural_graph`）；默认不传 BEV 图（`decision_views=hsgm` 可切回 BEV 版）；
+- 地图/决策表示：**累积全局节点图**（4.3.1，`AccumGraph`，节点/边仅来自已探索区域；候选=累积图中的前向局部节点）；
+- 决策输入：三张第一视角图（front 带候选标注，left/right 原始视图加视角标签）+ 节点图 JSON（`map_graph`/`waypoints`/`objects_nearby`/`subtasks`/`anchor_graph`/`structural_graph`）；默认不传 BEV 图（`decision_views=hsgm` 可切回 BEV 版）；
 - **原生 STOP**：模型输出 -1 即停止，直接执行，无外部停止门控/否决（与 VLN-CE/HSGM 一致）；
 - 子任务：**指令分句**（不再由模型自拟），中间子任务 -1 直接接受；
 - 语义：YOLOE（`stool` 词表、imgsz 1280、conf 0.25；侧视/前视在线检测）；

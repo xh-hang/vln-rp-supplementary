@@ -1,5 +1,5 @@
 45c2ac066233448b9f115277b9f88900465ca4d5daebbc63336e1a45d4c23d8f  ./gazebo_nav/docs/design.md
-a6007c1987747772ce0875519b07d8481c2c8cc3335eefafc3c38980368de5fb  ./gazebo_nav/docs/repro-results.md
+b319641738d00d5cc2c8dcb21ee4cd7294850adfadfe9ae7c5b9a1ba76ce932d  ./gazebo_nav/docs/repro-results.md
 ae57182f6542a3c2b9222d195c3255413e6dea334f008a3c5bfaefda01183267  ./gazebo_nav/navcore/accum_graph.py
 f2e24934642ca3d90052d7d3ef720cc0a6b35b55b74b6556746559a2c6842b39  ./gazebo_nav/navcore/deepseek_client.py
 04f7fa815d7cd3aa1f78cc8de36345e8b1d97c40313b2c456506dc2805063036  ./gazebo_nav/navcore/geometry.py
@@ -14,7 +14,7 @@ f9193d20cdaf75efb30db8d2c2d0abbb68603525245f64c7cd96e54e8274e03a  ./gazebo_nav/n
 e9f69992b9c3b30b2822eebc2fb4a4ead0fb26bf51a2e242e6c2ed4333d5117c  ./gazebo_nav/navcore/setup.py
 1127be856fd6e0ad7dcb5899102e8c9464a316df44d8b635d539ca65ae91058b  ./gazebo_nav/navcore/vln_planner.py
 8067c572c2437accb0fa90ae89bd2d4a4870162e3dabd6fa2b208492e3a68e25  ./gazebo_nav/navcore/waypoints.py
-532807fc8038c9cba6dedd9fdd5a0b01122fc709a28ced9035557403f3c430ef  ./gazebo_nav/README.md
+6e69c1d20f21a7cc121528cb4975ed86201f18c893bae04c643cfcaeb49618d9  ./gazebo_nav/README.md
 9562e5bd9dfef5e667168ee153d9d2d92ec3dd8586bfc96a8203ff3f8ada7cf7  ./gazebo_nav/ros2_ws/src/go2_llm_nav/config/nav2_params.yaml
 47a8fb5324f7395eafc2a46da154e69c2d21f72239e323fd1a860471fe0d1d5a  ./gazebo_nav/ros2_ws/src/go2_llm_nav/config/nav.yaml
 2a86e7e2562c08949227cf3e007ac2594beeac28dd602b56a317142a4a45ed33  ./gazebo_nav/ros2_ws/src/go2_llm_nav/go2_llm_nav/gt_odom.py

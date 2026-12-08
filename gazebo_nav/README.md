@@ -9,8 +9,8 @@ Baseline for the MP3D → Gazebo / VLN-CE navigation port used in Section 4.3.2.
 
 ## Scheme
 
-- Map: the online **accumulated node graph** (`AccumGraph`, 4.3.1). Nodes and edges are added only from the explored area; candidates are locally reachable accumulated nodes.
-- Decision input: three raw first-person RGB views + a JSON node graph (`map_graph` / `waypoints` / `objects_nearby` / `subtasks` / `anchor_graph` / `structural_graph`). The default is **no BEV image**; set `decision_views=hsgm` to restore the BEV version.
+- Map: the online **accumulated node graph** (`AccumGraph`, 4.3.1). Nodes and edges are added only from the explored area; candidates are forward local nodes in the accumulated graph.
+- Decision input: three first-person RGB views (front with candidate annotations; left/right raw with view labels) + a JSON node graph (`map_graph` / `waypoints` / `objects_nearby` / `subtasks` / `anchor_graph` / `structural_graph`). The default is **no BEV image**; set `decision_views=hsgm` to restore the BEV version.
 - Stop: **native model STOP**. The model's `-1` is executed directly; there is no external stop gate or veto.
 - Subtasks: instruction clauses (not model-generated); intermediate `-1` is accepted directly.
 - Semantics: YOLOE (`stool` vocabulary, `imgsz=1280`, `conf=0.25`; front/side online detection).
